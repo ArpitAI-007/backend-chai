@@ -7,9 +7,11 @@ const express = require('express')
 
 const app = express()
 const port = 4000
+// If there is a port defined in an env file than this port number doesn't matters
   
 app.get('/', (req, res) => {
   res.send('Hello World!! My name is Arpit Pathak')
+  
 })
 app.get('/arpit', (req,res) => {
     res.send("Now i am creating a different route")
